@@ -1,3 +1,7 @@
 Classes:
-- Vector
-- Colour
+
+. mathematics
+. vector
+. vecMath
+. colour
+. colourMath
