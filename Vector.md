@@ -31,6 +31,7 @@ _Note: To apply static operations to vector check out the vecMath class_
 > _new vector(2, 5).toString();_ Would return _"x: 2 y: 5"_
 
 ### Usage
+```
 //Create a vector storing and x, y of 3. 2
 var foo = new vector(3, 2);
 
@@ -63,3 +64,4 @@ var foo = new vector(4, 6);
 var test foo.set(foo.getX(), 5 * foo.getY()).toString():
 //Test yourself. What will the value of test be?
 //Answer: 'x: 4 y: 30'
+```
