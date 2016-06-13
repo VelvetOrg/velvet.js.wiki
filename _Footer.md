@@ -1,1 +1,1 @@
-Velvet is an opensource HTML5 game engine that allows for fast game programming.
+Velvet is an open source HTML5 game engine that allows for fast game programming.
