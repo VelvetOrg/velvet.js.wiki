@@ -1,7 +1,0 @@
-Classes:
-
-. mathematics
-. vector
-. vecMath
-. colour
-. colourMath
